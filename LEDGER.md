@@ -170,3 +170,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 162 | 2026-11-30 | Kamal Khatwani | Work (99%) on #97: Phusphus misses proper nouns that are right there on your screen | 1,188 | provisional | https://github.com/kamal0808/phusphus/pull/89 |
 | 163 | 2026-11-30 | Kamal Khatwani | Idea (1%) for #98: A Next button on the floating bar that skips to your next Claude chat | 8 | provisional | https://github.com/kamal0808/phusphus/pull/90 |
 | 164 | 2026-11-30 | Kamal Khatwani | Work (99%) on #98: A Next button on the floating bar that skips to your next Claude chat | 792 | provisional | https://github.com/kamal0808/phusphus/pull/90 |
+| 165 | 2026-11-30 | Kamal Khatwani | Idea (1%) for #100: Stop the Phusphus site saying it is open source | 4 | provisional | https://github.com/kamal0808/phusphus/pull/92 |
+| 166 | 2026-11-30 | Kamal Khatwani | Work (99%) on #100: Stop the Phusphus site saying it is open source | 346 | provisional | https://github.com/kamal0808/phusphus/pull/92 |
