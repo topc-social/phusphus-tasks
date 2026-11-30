@@ -166,3 +166,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 158 | 2026-11-27 | Kamal Khatwani | Work (99%) on #95: Release Phusphus 0.15: hear you on the Mac | 792 | provisional | https://github.com/kamal0808/phusphus/pull/86 |
 | 159 | 2026-11-28 | Kamal Khatwani | Idea (1%) for #96: Phusphus mishears more since it started hearing on the Mac | 8 | provisional | https://github.com/topc-social/phusphus-tasks/issues/96 |
 | 160 | 2026-11-28 | Kamal Khatwani (via Claude) | Work (99%) on #96: Phusphus mishears more since it started hearing on the Mac | 792 | provisional | https://github.com/kamal0808/phusphus/pull/88 |
+| 161 | 2026-11-30 | Kamal Khatwani | Idea (1%) for #97: Phusphus misses proper nouns that are right there on your screen | 12 | provisional | https://github.com/kamal0808/phusphus/pull/89 |
+| 162 | 2026-11-30 | Kamal Khatwani | Work (99%) on #97: Phusphus misses proper nouns that are right there on your screen | 1,188 | provisional | https://github.com/kamal0808/phusphus/pull/89 |
