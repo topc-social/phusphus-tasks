@@ -176,3 +176,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 168 | 2026-12-01 | Kamal Khatwani | Work (99%) on #99: Some dictations come back from Phusphus without any cleanup | 792 | provisional | https://github.com/kamal0808/phusphus/pull/91 |
 | 169 | 2026-12-01 | Kamal Khatwani | Idea (1%) for #101: Phusphus reads the message you're replying to, to spell it right | 27 | provisional | https://github.com/kamal0808/phusphus/pull/93 |
 | 170 | 2026-12-01 | Kamal Khatwani | Work (99%) on #101: Phusphus reads the message you're replying to, to spell it right | 2,673 | provisional | https://github.com/kamal0808/phusphus/pull/93 |
+| 171 | 2026-12-02 | Kamal Khatwani | Idea (1%) for #103: Press Esc while talking to cancel the dictation | 8 | provisional | https://github.com/kamal0808/phusphus/pull/95 |
+| 172 | 2026-12-02 | Kamal Khatwani | Work (99%) on #103: Press Esc while talking to cancel the dictation | 792 | provisional | https://github.com/kamal0808/phusphus/pull/95 |
