@@ -182,3 +182,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 174 | 2026-12-02 | Kamal Khatwani (via Claude) | Work (99%) on #106: Your reply's wording follows the conversation, and carries on what you typed | 792 | provisional | https://github.com/kamal0808/phusphus/pull/97 |
 | 175 | 2026-12-02 | Kamal Khatwani | Idea (1%) for #107: Release v0.16: replies that follow the conversation, Esc to cancel | 4 | provisional | https://github.com/kamal0808/phusphus/pull/98 |
 | 176 | 2026-12-02 | Kamal Khatwani | Work (99%) on #107: Release v0.16: replies that follow the conversation, Esc to cancel | 346 | provisional | https://github.com/kamal0808/phusphus/pull/98 |
+| 177 | 2026-12-02 | Kamal Khatwani | Idea (1%) for #102: Measure how often Phusphus gets a dictation wrong, and why | 27 | provisional | https://github.com/topc-social/phusphus-tasks/issues/102 |
+| 178 | 2026-12-02 | Kamal Khatwani (via Claude) | Work (99%) on #102: Measure how often Phusphus gets a dictation wrong, and why | 2,673 | provisional | https://github.com/kamal0808/phusphus/pull/94 |
