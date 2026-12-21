@@ -190,3 +190,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 182 | 2026-12-07 | Kamal Khatwani | Work (99%) on #108: Phusphus log no longer fills up with a line every second | 792 | provisional | https://github.com/kamal0808/phusphus/pull/99 |
 | 183 | 2026-12-19 | Kamal Khatwani | Idea (1%) for #109: Dictation keeps working when Cloudflare is slow: a backup server on the Mac mini | 27 | provisional | https://github.com/kamal0808/phusphus/pull/101 |
 | 184 | 2026-12-19 | Kamal Khatwani | Work (99%) on #109: Dictation keeps working when Cloudflare is slow: a backup server on the Mac mini | 2,673 | provisional | https://github.com/kamal0808/phusphus/pull/101 |
+| 185 | 2026-12-21 | Kamal Khatwani | Idea (1%) for #112: Define Phusphus's first customer group (ICP) with founderbot, and switch founderbot on for the repo | 27 | provisional | https://github.com/topc-social/phusphus-tasks/issues/112 |
+| 186 | 2026-12-21 | Kamal Khatwani (via Claude) | Work (99%) on #112: Define Phusphus's first customer group (ICP) with founderbot, and switch founderbot on for the repo | 2,673 | provisional | https://github.com/kamal0808/phusphus/pull/103 |
