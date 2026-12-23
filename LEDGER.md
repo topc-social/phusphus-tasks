@@ -194,3 +194,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 186 | 2026-12-21 | Kamal Khatwani (via Claude) | Work (99%) on #112: Define Phusphus's first customer group (ICP) with founderbot, and switch founderbot on for the repo | 2,673 | provisional | https://github.com/kamal0808/phusphus/pull/103 |
 | 187 | 2026-12-21 | Kamal Khatwani | Idea (1%) for #113: Stopping and restarting at once loses the first take; clean-up returns 502 | 12 | provisional | https://github.com/kamal0808/phusphus/pull/104 |
 | 188 | 2026-12-21 | Kamal Khatwani | Work (99%) on #113: Stopping and restarting at once loses the first take; clean-up returns 502 | 1,188 | provisional | https://github.com/kamal0808/phusphus/pull/104 |
+| 189 | 2026-12-23 | Kamal Khatwani | Idea (1%) for #115: Release v0.17: a quick second take no longer loses the first | 4 | provisional | https://github.com/kamal0808/phusphus/pull/105 |
+| 190 | 2026-12-23 | Kamal Khatwani | Work (99%) on #115: Release v0.17: a quick second take no longer loses the first | 346 | provisional | https://github.com/kamal0808/phusphus/pull/105 |
